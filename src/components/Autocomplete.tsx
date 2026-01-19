@@ -61,7 +61,6 @@ const Autocomplete = () => {
 		}
 	};
 
-	// Address
 	const convertUsAutocompleteSuggestionToFormValues = (address: UsAutocompleteSuggestion) => {
 			return {
 				...formValues,
@@ -76,7 +75,6 @@ const Autocomplete = () => {
 	const validateAddress = async (addressToValidate: AutoCompleteForm ) => {
 
 		setError("");
-		// if (addressToValidate.country === "US") {
 		const lookup = new SmartySDK.usStreet.Lookup();
 		lookup.street = addressToValidate.address1;
 		lookup.street2 = addressToValidate.address2;
