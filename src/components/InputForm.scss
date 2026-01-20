@@ -10,3 +10,13 @@
 	display: inline-block;
 	width: calc(100% - 230px);
 }
+
+.autocomplete--button-container {
+	text-align: right;
+	margin-top: 15px;
+}
+
+.autocomplete--validate-button {
+	padding: 8px 20px;
+	cursor: pointer;
+}
