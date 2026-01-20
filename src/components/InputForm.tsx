@@ -94,10 +94,12 @@ const InputForm: React.FC<Props> = ({
 					))}
 				</select>
 			</div>
-			<button onClick={e => {
-				e.preventDefault();
-				validateCallback(formValues);
-			}}>Validate</button>
+			<div className="autocomplete--button-container">
+				<button className="autocomplete--validate-button" onClick={e => {
+					e.preventDefault();
+					validateCallback(formValues);
+				}}>Validate</button>
+			</div>
 		</form>
 	);
 };
