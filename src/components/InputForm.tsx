@@ -30,6 +30,7 @@ const InputForm: React.FC<Props> = ({
 
 	return (
 		<form className="autocomplete--input-form">
+			<h2 className="autocomplete--form-title">Address Autocomplete Form</h2>
 			<div className="autocomplete--input-group">
 				<label
 					htmlFor="shouldValidate"
